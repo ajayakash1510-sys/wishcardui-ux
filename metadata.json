@@ -1,0 +1,6 @@
+{
+  "name": "CHAPTER 18",
+  "description": "UI/UX structure prototype for an 18th birthday website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
